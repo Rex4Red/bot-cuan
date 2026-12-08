@@ -1,0 +1,29 @@
+[
+  {
+    "name": "sessionid",
+    "value": "ISI_COOKIE_SESSIONID_TIKTOK_DISINI",
+    "domain": ".tiktok.com",
+    "path": "/",
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sessionid_ss",
+    "value": "ISI_COOKIE_SESSIONID_TIKTOK_DISINI",
+    "domain": ".tiktok.com",
+    "path": "/",
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sid_tt",
+    "value": "ISI_COOKIE_SESSIONID_TIKTOK_DISINI",
+    "domain": ".tiktok.com",
+    "path": "/",
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]

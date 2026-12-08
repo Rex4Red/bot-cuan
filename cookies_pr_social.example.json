@@ -1,0 +1,20 @@
+[
+  {
+    "name": "door",
+    "value": "new",
+    "domain": "pr.social",
+    "path": "/",
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "token",
+    "value": "ISI_COOKIE_TOKEN_PR_SOCIAL_DISINI",
+    "domain": "pr.social",
+    "path": "/",
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Strict"
+  }
+]

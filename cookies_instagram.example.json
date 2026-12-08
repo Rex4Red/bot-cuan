@@ -1,0 +1,29 @@
+[
+  {
+    "name": "sessionid",
+    "value": "ISI_COOKIE_SESSIONID_INSTAGRAM_DISINI",
+    "domain": ".instagram.com",
+    "path": "/",
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ds_user_id",
+    "value": "OPSIONAL_DS_USER_ID",
+    "domain": ".instagram.com",
+    "path": "/",
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "csrftoken",
+    "value": "OPSIONAL_CSRFTOKEN",
+    "domain": ".instagram.com",
+    "path": "/",
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]

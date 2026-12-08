@@ -1,0 +1,44 @@
+# Secrets & local config
+.env
+cookies*.json
+!cookies_*.example.json
+.telegram-cookie/
+.ig-login-required
+.ig-activity-pause
+.pr-task-uncertain
+
+# Browser session / cookies
+browser_profile/
+browser_profile_*/
+
+# Logs & debug artifacts
+logs/
+screenshots/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+AGENT.md
+CLAUDE.md
+.agent-mem/
+
+# Auto-generated agent rules (personalized per developer)
+.brainsync/agent-rules.md
+
+# Auto-generated AI agent & IDE exclusions
+.cursorrules
+.clineRules
+.agent/
+.agents/
+.brainsync/
+.cursor/
+.vscode/
+.mcp.json
+.windsurfrules
+.gemini/
+.cline/
